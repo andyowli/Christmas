@@ -2,7 +2,14 @@
   <h1>冬夜灯会 · 维多利亚港</h1>
 </div>
 
-一座以香港维多利亚港夜景为背景的粒子圣诞树网页。使用 Next.js App Router 与 Tailwind CSS，可静态导出。
+<div>
+  <p>
+    一座以香港维多利亚港夜景为背景的粒子圣诞树网页。使用 Next.js App Router 、Three.js 与 Tailwind CSS，可静态导出。
+    可以播放音乐，编写心愿祝福，也能添加自己的照片(最多8张)，有照片的同时，可以在纯净模式和照片模式之间切换。在圣诞节来临之际，给你带来一丝丝氛围感。
+  </p>
+</div>
+<img width="3792" height="1798" alt="image" src="https://github.com/user-attachments/assets/c194547d-d3e0-425f-9888-e6cc622509fd" />
+
 
 ## 本地运行
 
