@@ -1,5 +1,5 @@
 <div align="center">
-  <font size="70">冬夜灯会 · 维多利亚港</font>
+  <h1>冬夜灯会 · 维多利亚港</h1>
 </div>
 
 一座以香港维多利亚港夜景为背景的粒子圣诞树网页。使用 Next.js App Router 与 Tailwind CSS，可静态导出。
