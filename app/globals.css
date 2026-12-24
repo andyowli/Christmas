@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-outfit), "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-serif: var(--font-serif-sc), "Noto Serif SC", "Songti SC", serif;
+}
+
+html,
+body {
+  height: 100%;
+  background: #06101c;
+}
+
+body {
+  margin: 0;
+}
